@@ -1,0 +1,6 @@
+Alert ID: 202 | Description: brain fog | Severity: CRITICAL | Status: PROCESSED
+Alert ID: 201 | Description: heart attack | Severity: HIGH | Status: PROCESSED
+Alert ID: 203 | Description: headache | Severity: LOW | Status: PROCESSED
+Alert ID: 201 | Description: headache | Severity: MEDIUM | Status: PROCESSED
+Alert ID: 202 | Description: batta | Severity: CRITICAL | Status: PROCESSED
+Alert ID: 203 | Description: headache | Severity: MEDIUM | Status: PROCESSED
